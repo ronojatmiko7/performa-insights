@@ -1,6 +1,6 @@
 ---
 seoTitle: "Cara Membuat SOP Perusahaan: 7 Langkah agar Dijalankan"
-metaDescription: "SOP perusahaan disusun dari pekerjaan yang benar-benar dikerjakan, lalu diuji di lantai kerja. Tujuh langkah, tanda butuh bantuan luar, dan cara memilihnya."
+metaDescription: "SOP perusahaan disusun dari pekerjaan yang benar-benar dikerjakan, lalu diuji di lantai kerja. Tujuh langkah, tanda butuh bantuan luar, cara memilihnya."
 title: "Cara Membuat SOP Perusahaan yang Benar-Benar Dijalankan, dan Kapan Perlu Bantuan dari Luar"
 slug: "cara-membuat-sop-perusahaan-yang-dijalankan"
 date: "2026-12-14"
